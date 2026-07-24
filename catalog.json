@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-07-24T23:17:49.375Z",
+  "entries": [
+    {
+      "id": "qwen2.5-0.5b-instruct",
+      "version": "1.0.0",
+      "name": "Qwen2.5 0.5B Instruct",
+      "description": "Qwen2.5 0.5B Instruct, Q4_K_M quantized. Small enough to download in under a minute and run on a laptop CPU, instruction-tuned, and verified to work with grammar-constrained structured output. Intended as the first cartridge a developer pulls.",
+      "author": {
+        "name": "Qwen Team, Alibaba Cloud",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
+      },
+      "license": "Apache-2.0",
+      "tags": [
+        "qwen",
+        "instruct",
+        "small",
+        "starter",
+        "cpu-friendly"
+      ],
+      "categories": [
+        "text",
+        "chat"
+      ],
+      "downloadUrl": "https://github.com/revhappy/catalog/releases/download/qwen2.5-0.5b-instruct-1.0.0/qwen2.5-0.5b-instruct-1.0.0.mcart",
+      "downloadSizeBytes": 385352605,
+      "sha256": "a58642b5202e95220db21893a8ec772c0d8c5201b7a47db1bebc993bcc09bf48",
+      "publishedAt": "2026-07-24T23:16:26.014Z",
+      "manifest": {
+        "schemaVersion": "1.0.0",
+        "id": "qwen2.5-0.5b-instruct",
+        "name": "Qwen2.5 0.5B Instruct",
+        "version": "1.0.0",
+        "weights": {
+          "format": "gguf",
+          "path": "weights/model.gguf",
+          "sizeBytes": 397808192,
+          "sha256": "6eb923e7d26e9cea28811e1a8e852009b21242fb157b26149d3b188f3a8c8653",
+          "quantization": "Q4_K_M"
+        },
+        "capabilities": {
+          "inputModalities": [
+            "text"
+          ],
+          "outputModalities": [
+            "text"
+          ],
+          "contextWindowTokens": 32768,
+          "supportsTextCompletion": true,
+          "supportsTextChat": true,
+          "supportsStreaming": true,
+          "structuredJsonOutput": true,
+          "toolCalling": true
+        },
+        "author": {
+          "name": "Qwen Team, Alibaba Cloud",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
+        },
+        "license": "Apache-2.0",
+        "description": "Qwen2.5 0.5B Instruct, Q4_K_M quantized. Small enough to download in under a minute and run on a laptop CPU, instruction-tuned, and verified to work with grammar-constrained structured output. Intended as the first cartridge a developer pulls.",
+        "requirements": {
+          "estimatedRuntimeMemoryMb": 1281,
+          "minDeviceMemoryMb": 1538,
+          "preferredAcceleration": [
+            "gpu",
+            "cpu"
+          ]
+        }
+      },
+      "featured": true
+    }
+  ]
+}
